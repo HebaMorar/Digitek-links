@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiGiTeK_JPU Links</title>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 10px;
+    }
+
+    /* LOGO */
+    .logo-container {
+      text-align: center;
+      margin-bottom: 40px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .logo-container img {
+      width: 160px;
+      filter: drop-shadow(0 0 12px #00eaff);
+    }
+
+    .title {
+      font-size: 2rem;
+      font-weight: bold;
+      margin-top: 10px;
+      color: white;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px #00eaff;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* LINKS GRID */
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    a.link-box {
+      text-decoration: none;
+      color: white;
+      width: 140px;
+      height: 140px;
+      border-radius: 15px;
+      background: rgba(0, 0, 0, 0.4);
+      border: 2px solid #00eaff;
+      box-shadow: 0 0 12px #00eaff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+
+    a.link-box:hover {
+      transform: scale(1.12);
+      box-shadow: 0 0 25px #7b2cff;
+      border-color: #7b2cff;
+    }
+
+    a.link-box img.icon {
+      width: 45px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 0 6px #00eaff);
+    }
+
+    .qr {
+      width: 55px;
+      height: 55px;
+      background: #fff;
+      border-radius: 10px;
+      position: absolute;
+      bottom: -15px;
+      right: -15px;
+      padding: 5px;
+      box-shadow: 0 0 10px #00eaff;
+      transform: scale(0.8);
+      transition: 0.3s;
+    }
+
+    a.link-box:hover .qr {
+      transform: scale(1);
+      box-shadow: 0 0 15px #7b2cff;
+    }
+
+    footer {
+      margin-top: 60px;
+      color: #777;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    @media(max-width: 500px) {
+      .link-box {
+        width: 120px;
+        height: 120px;
+      }
+      .link-box img.icon {
+        width: 35px;
+      }
+      .qr {
+        width: 45px;
+        height: 45px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- LOGO -->
+  <div class="logo-container">
+    <img src="logo.jpeg" alt="DiGiTeK_JPU Logo">
+    <div class="title">DiGiTeK_JPU</div>
+  </div>
+
+  <!-- LINKS GRID -->
+  <div class="links">
+
+    <!-- Instagram -->
+    <a class="link-box" href="https://www.instagram.com/digitek_jpu/" target="_blank" rel="noopener noreferrer">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+      Instagram
+      <img class="qr" src="inst.png" alt="Instagram QR">
+    </a>
+
+    <!-- Facebook --> 
+    <a class="link-box" href="https://www.facebook.com/profile.php?id=61582459690920" target="_blank" rel="noopener noreferrer">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+      Facebook
+      <img class="qr" src="face.png" alt="Facebook QR">
+    </a>
+
+   <!-- WhatsApp -->
+<a class="link-box" href="https://chat.whatsapp.com/LCqyZYRcfVdCo8nVceNg6R" target="_blank" rel="noopener noreferrer">
+  <img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+  WhatsApp
+  <img class="qr" src="whats.png" alt="WhatsApp QR">
+</a>
+
+
+    <!-- LinkedIn -->
+    <a class="link-box" href="https://www.linkedin.com/in/digitek-jpu-119525395/" target="_blank" rel="noopener noreferrer">
+      <img class="icon" src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+      LinkedIn
+      <img class="qr" src="linkedin.png" alt="LinkedIn QR">
+    </a>
+
+  </div>
+
+  <footer>© 2025 DiGiTeK_JPU – Tech Community</footer>
+
+</body>
+</html>
